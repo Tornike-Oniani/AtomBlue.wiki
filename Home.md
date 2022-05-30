@@ -1,5 +1,5 @@
 # Color palette
-## AtomBlue
+### AtomBlue
 * purple - a626a4
 * yellow - dc9805 (darker - c99014)
 * black - 3c3a4b
