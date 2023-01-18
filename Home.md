@@ -7,6 +7,7 @@
 * green - 50a14f
 * red - e45649
 * brown - b3694d
+* gray - FFA0A1A7
 
 ### Blue (Default)
 * blue - 0000ff
